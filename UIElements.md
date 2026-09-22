@@ -1,3 +1,3 @@
-# heading 1
-## subheading 1
-# heading 2
+# Glossary
+# Dictionary of UI elements
+# Default property values
